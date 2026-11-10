@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="736" height="276" viewBox="0 0 736 276" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+  <title>20+ AI applications, 30+ client MVPs and POCs, 15+ Gemini Enterprise forward deployments at Cloud Ambassadors
+  </title>
+  <rect x="0.5" y="0.5" width="735" height="275" rx="14" fill="#111111" stroke="#222222"/>
+  <text x="24" y="36" font-size="9" fill="#868f97" font-weight="600" letter-spacing="1.1">AND MORE · BUILT AT CLOUD AMBASSADORS
+  </text>
+  <text x="24" y="74" font-size="26" fill="#ffffff" font-weight="600" letter-spacing="-0.8">18+
+  </text>
+  <text x="24" y="92" font-size="12" fill="#868f97">AI applications
+  </text>
+  <line x1="184" y1="52" x2="184" y2="94" stroke="#222222"/>
+  <text x="204" y="74" font-size="26" fill="#ffffff" font-weight="600" letter-spacing="-0.8">30+
+  </text>
+  <text x="204" y="92" font-size="12" fill="#868f97">Client MVPs &amp; POCs
+  </text>
+  <line x1="354" y1="52" x2="354" y2="94" stroke="#222222"/>
+  <text x="384" y="74" font-size="26" fill="#ffffff" font-weight="600" letter-spacing="-0.8">15+
+  </text>
+  <text x="384" y="92" font-size="12" fill="#868f97">Gemini Enterprise forward deployments
+  </text>
+  <line x1="24" y1="112" x2="354" y2="112" stroke="#222222"/>
+  <text x="24" y="130" font-size="12.5" fill="#ffffff" font-weight="500" letter-spacing="0" text-anchor="start">GCP Release Notes Agent
+  </text>
+  <text x="24" y="145" font-size="11" fill="#868f97" font-weight="400" letter-spacing="0" text-anchor="start">Google ADK · BigQuery · Gemini
+  </text>
+  <line x1="24" y1="152" x2="354" y2="152" stroke="#222222"/>
+  <text x="24" y="170" font-size="12.5" fill="#ffffff" font-weight="500" letter-spacing="0" text-anchor="start">Live Voice Agent
+  </text>
+  <text x="24" y="185" font-size="11" fill="#868f97" font-weight="400" letter-spacing="0" text-anchor="start">Gemini Live · Three.js
+  </text>
+  <line x1="24" y1="192" x2="354" y2="192" stroke="#222222"/>
+  <text x="24" y="210" font-size="12.5" fill="#ffffff" font-weight="500" letter-spacing="0" text-anchor="start">Gifinity
+  </text>
+  <text x="24" y="225" font-size="11" fill="#868f97" font-weight="400" letter-spacing="0" text-anchor="start">Gemini · Canvas sprite-to-GIF
+  </text>
+  <line x1="384" y1="112" x2="714" y2="112" stroke="#222222"/>
+  <text x="384" y="130" font-size="12.5" fill="#ffffff" font-weight="500" letter-spacing="0" text-anchor="start">Podcast Idea Generator
+  </text>
+  <text x="384" y="145" font-size="11" fill="#868f97" font-weight="400" letter-spacing="0" text-anchor="start">BigQuery · Elasticsearch
+  </text>
+  <line x1="384" y1="152" x2="714" y2="152" stroke="#222222"/>
+  <text x="384" y="170" font-size="12.5" fill="#ffffff" font-weight="500" letter-spacing="0" text-anchor="start">Sentiment Analyzer
+  </text>
+  <text x="384" y="185" font-size="11" fill="#868f97" font-weight="400" letter-spacing="0" text-anchor="start">Gemini · NLP
+  </text>
+  <line x1="24" y1="246.5" x2="712" y2="246.5" stroke="#222222"/>
+  <text x="24" y="264" font-size="11.5" fill="#ffffff" font-weight="500" letter-spacing="0" text-anchor="start" xml:space="preserve">Explore all on boxsand.cafoundry.ai  ↗
+  </text>
+</svg>

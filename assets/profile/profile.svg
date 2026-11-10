@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="312" viewBox="0 0 1000 312" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+  <title>What I Do, Notable Experience
+  </title>
+  <rect x="0.5" y=".5" width="491" height="311" rx="16" fill="#0b0b0b" stroke="#1e1e1e"/>
+  <text x="24.0" y="40" font-size="16" fill="#ffffff" font-weight="600" letter-spacing="-0.3" text-anchor="start">What I Do
+  </text>
+  <text x="24.0" y="60" font-size="12" fill="#868f97" font-weight="400" letter-spacing="0" text-anchor="start">Architect. Build. Deliver. Scale.
+  </text>
+  <rect x="24.0" y="95" width="6" height="1.5" fill="#868f97"/>
+  <text x="40.0" y="100" font-size="12.5" fill="#c4c8cc" font-weight="400" letter-spacing="0" text-anchor="start">End-to-end data, AI &amp; solutions on GCP
+  </text>
+  <line x1="24.0" y1="114" x2="468" y2="114" stroke="#181818"/>
+  <rect x="24.0" y="127" width="6" height="1.5" fill="#868f97"/>
+  <text x="40.0" y="132" font-size="12.5" fill="#c4c8cc" font-weight="400" letter-spacing="0" text-anchor="start">BRDs, TRDs, TCOs, MRRs  &amp; SOWs
+  </text>
+  <line x1="24.0" y1="146" x2="468" y2="146" stroke="#181818"/>
+  <rect x="24.0" y="159" width="6" height="1.5" fill="#868f97"/>
+  <text x="40.0" y="164" font-size="12.5" fill="#c4c8cc" font-weight="400" letter-spacing="0" text-anchor="start">Scalable system design - HLD  &amp; LLD
+  </text>
+  <line x1="24.0" y1="178" x2="468" y2="178" stroke="#181818"/>
+  <rect x="24.0" y="191" width="6" height="1.5" fill="#868f97"/>
+  <text x="40.0" y="196" font-size="12.5" fill="#c4c8cc" font-weight="400" letter-spacing="0" text-anchor="start">Lead development, reviews &amp; deployments
+  </text>
+  <line x1="24.0" y1="210" x2="468" y2="210" stroke="#181818"/>
+  <rect x="24.0" y="223" width="6" height="1.5" fill="#868f97"/>
+  <text x="40.0" y="228" font-size="12.5" fill="#c4c8cc" font-weight="400" letter-spacing="0" text-anchor="start">Engineering standards &amp; mentoring
+  </text>
+  <line x1="24.0" y1="242" x2="468" y2="242" stroke="#181818"/>
+  <rect x="24.0" y="255" width="6" height="1.5" fill="#868f97"/>
+  <text x="40.0" y="260" font-size="12.5" fill="#c4c8cc" font-weight="400" letter-spacing="0" text-anchor="start">Bridge consulting and engineering
+  </text>
+  <rect x="508.50" y=".5" width="491" height="311" rx="16" fill="#0b0b0b" stroke="#1e1e1e"/>
+  <text x="532.00" y="40" font-size="16" fill="#ffffff" font-weight="600" letter-spacing="-0.3" text-anchor="start">Experience
+  </text>
+  <text x="532.00" y="60" font-size="12" fill="#868f97" font-weight="400" letter-spacing="0" text-anchor="start">Career progression.
+  </text>
+  <line x1="540.17" y1="106" x2="540.17" y2="168" stroke="#2e2e2e"/>
+  <text x="532.00" y="88" font-size="13.5" fill="#ffffff" font-weight="600" letter-spacing="-0.2">Cloud Ambassadors
+  </text>
+  <text x="976" y="88" font-size="11" fill="#868f97" text-anchor="end">Bengaluru
+  </text>
+  <circle cx="540.17" cy="106" r="3.5" fill="#ffa16c" stroke="#ffa16c"/>
+  <text x="552.00" y="110" font-size="12" fill="#ffffff" font-weight="500">Lead Architect / Lead Tech Evangelist
+  </text>
+  <text x="976" y="110" font-size="11" fill="#868f97" text-anchor="end">Apr 2026 – Present
+  </text>
+  <circle cx="540.17" cy="137" r="3.5" fill="#0b0b0b" stroke="#868f97"/>
+  <text x="552.00" y="141" font-size="12" fill="#c4c8cc" font-weight="400">Data, AI &amp; ML Architect
+  </text>
+  <text x="976" y="141" font-size="11" fill="#868f97" text-anchor="end">Apr 2025 – Mar 2026
+  </text>
+  <circle cx="540.17" cy="168" r="3.5" fill="#0b0b0b" stroke="#868f97"/>
+  <text x="552.00" y="172" font-size="12" fill="#c4c8cc" font-weight="400">Senior Data Engineer
+  </text>
+  <text x="976" y="172" font-size="11" fill="#868f97" text-anchor="end">Nov 2024 – Mar 2025
+  </text>
+  <line x1="540.17" y1="228" x2="540.17" y2="259" stroke="#2e2e2e"/>
+  <text x="532.00" y="210" font-size="13.5" fill="#ffffff" font-weight="600" letter-spacing="-0.2">Accenture
+    <tspan fill="#868f97" font-size="11" font-weight="400"/>
+  </text>
+  <circle cx="540.17" cy="228" r="3.5" fill="#0b0b0b" stroke="#868f97"/>
+  <text x="552.00" y="232" font-size="12" fill="#c4c8cc" font-weight="400">Data Engineer
+  </text>
+  <text x="976" y="232" font-size="11" fill="#868f97" text-anchor="end">Dec 2023 – Nov 2024
+  </text>
+  <circle cx="540.17" cy="259" r="3.5" fill="#0b0b0b" stroke="#868f97"/>
+  <text x="552.00" y="263" font-size="12" fill="#c4c8cc" font-weight="400">Associate Data Engineer
+  </text>
+  <text x="976" y="263" font-size="11" fill="#868f97" text-anchor="end">Nov 2021 – Nov 2023
+  </text>
+</svg>

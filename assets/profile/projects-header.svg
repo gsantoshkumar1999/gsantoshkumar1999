@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="84" viewBox="0 0 1000 84" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+  <title>Featured Projects
+  </title>
+  <rect x="0.5" y="0.5" width="999" height="83" rx="16" fill="#0b0b0b" stroke="#1e1e1e"/>
+  <text x="28" y="40" font-size="22" fill="#ffffff" font-weight="600" letter-spacing="-0.6" text-anchor="start">Featured Projects
+  </text>
+  <text x="28" y="62" font-size="13" fill="#868f97" font-weight="400" letter-spacing="0" text-anchor="start">Real-world products with end-to-end ownership — from architecture to production.
+  </text>
+  <rect x="808.5" y="26.5" width="163" height="32" rx="16" fill="#111111" stroke="#2e2e2e"/>
+  <text x="890" y="47" font-size="12.5" fill="#ffffff" font-weight="500" letter-spacing="0" text-anchor="middle" xml:space="preserve">View boxsand.ai ↗
+  </text>
+</svg>

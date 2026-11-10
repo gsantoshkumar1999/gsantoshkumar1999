@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="196" viewBox="0 0 1000 196" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img"><title>Let&#x27;s build what&#x27;s next together</title><defs><clipPath id="p"><rect width="1000" height="196" rx="16"/></clipPath>
+<radialGradient id="g" cx=".5" cy="1.1" r=".55"><stop offset="0" stop-color="#ffa16c" stop-opacity=".2"/><stop offset="1" stop-color="#ffa16c" stop-opacity="0"/></radialGradient></defs>
+<rect x="0.5" y="0.5" width="999" height="195" rx="16" fill="#0b0b0b" stroke="#1e1e1e"/><rect width="1000" height="196" fill="url(#g)" clip-path="url(#p)"/>
+<text x="500" y="84" font-size="32" fill="#ffffff" font-weight="700" letter-spacing="-1.3" text-anchor="middle" >Let’s build what’s next together.</text>
+<text x="500" y="114" font-size="14" fill="#868f97" font-weight="400" letter-spacing="0" text-anchor="middle" >Open to collaborations, opportunities and interesting challenges.</text>
+<text x="500" y="156" font-size="10" fill="#4d5258" font-weight="600" letter-spacing="2.2" text-anchor="middle" xml:space="preserve">DREAM BIGGER  ·  BUILD DEEPER</text></svg>
