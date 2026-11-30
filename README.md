@@ -43,7 +43,7 @@
 
 <a href="https://boxsand.cafoundry.ai/pixora"> <img src="./assets/profile/p09.svg" width="24%" alt="Pixora Studio" /> <a href="https://envoy.cafoundry.ai/"><img src="./assets/profile/p10.svg" width="24%" alt="Envoy" /></a> <a href="https://bluprint.canexus.ai/"><img src="./assets/profile/p11.svg" width="24%" alt="Bluprint" /></a> <a href="https://github.com/The-Cloud-Ambassadors/ca-kavach"><img src="./assets/profile/p12.svg" width="24%" alt="Kavach" /></a>
 
-<a href="https://boxsand.cafoundry.ai/samurai"><img src="./assets/profile/p13.svg" width="24%" alt="SAMurAI" /></a> <a href="https://boxsand.cafoundry.ai/"><img src="./assets/profile/p-more.svg" width="73%" alt="20+ AI applications, 30+ client MVPs and POCs, 15+ Gemini Enterprise deployments at Cloud Ambassadors" /></a>
+<a href="https://boxsand.cafoundry.ai/samurai"><img src="./assets/profile/p13.svg" width="24%" alt="SAMurAI" /></a> <a href="https://supersextillion.github.io/mintrail/"><img src="./assets/profile/p14.svg" width="24%" alt="Mintrail" /></a> <a href="https://boxsand.cafoundry.ai/"><img src="./assets/profile/p-more.svg" width="49%" alt="20+ AI applications, 30+ client MVPs and POCs, 15+ Gemini Enterprise deployments at Cloud Ambassadors" /></a>
 
 </div>
 
